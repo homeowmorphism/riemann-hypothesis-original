@@ -8,6 +8,9 @@
 # the site changes. If the captures do not supply the archive, the parts come from alpo.ge.
 # Set RH_ARCHIVE_URL to download from one place only, such as RH_ARCHIVE_URL=https://alpo.ge.
 set -euo pipefail
+# Use the C locale, so that sort orders names by byte and diff prints its messages in English.
+# The checks below compare both with fixed strings.
+export LC_ALL=C
 
 SHA256=9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc
 # When the Wayback Machine captured each part, part01 first.

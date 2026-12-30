@@ -24,6 +24,10 @@ not live status.
 | Comparator v4.33.0 | Pass (build step stubbed) | — |
 | Full `lake comparator` run | Pass | Running (final kernel) |
 
+Andrew's results page asks to be cited as: Andrew V. Sutherland, *Verification files for the
+Lean proof of the Riemann Hypothesis*, Massachusetts Institute of Technology, 20 November 2026,
+<https://math.mit.edu/~drew/grh/>.
+
 Andrew used the published archive, with Lean v4.33.1 for builds and Lean v4.36.0 for nanoda
 and the default/paranoid kernel checks. He built con-leche, con-ron, and lean4lean from source,
 at the checker commits shown above. The versions bundled with Lean v4.36.0 cannot check this
